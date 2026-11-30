@@ -1,0 +1,6 @@
+name "Note Tracker"
+description "Status light for note tracks: red if the scene has any, green if clean. Installs itself as a startup script. Buttons are under V1_Scripts."
+version 1.0
+run "V1_NoteTracker.ms"
+drop "V1_NoteTracker.ms"
+clear temp on MAX exit
